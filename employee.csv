@@ -1,0 +1,19 @@
+EMP_ID,END_DATE,FIRST_NAME,LAST_NAME,START_DATE,TITLE,ASSIGNED_BRANCH_ID,DEPT_ID,SUPERIOR_EMP_ID
+1,NULL,Michael,Smith,00:00.0,President,1,3,NULL
+2,NULL,Susan,Barker,00:00.0,Vice President,1,3,1
+3,NULL,Robert,Tyler,00:00.0,Treasurer,1,3,2
+4,NULL,Susan,Hawthorne,00:00.0,Operations Manager,1,1,2
+5,NULL,John,Gooding,00:00.0,Loan Manager,1,2,2
+6,NULL,Helen,Fleming,00:00.0,Head Teller,1,1,4
+7,NULL,Chris,Tucker,00:00.0,Teller,1,1,6
+8,NULL,Sarah,Parker,00:00.0,Teller,1,1,6
+9,NULL,Jane,Grossman,00:00.0,Teller,1,1,6
+10,NULL,Paula,Roberts,00:00.0,Head Teller,2,1,4
+11,NULL,Thomas,Ziegler,00:00.0,Teller,2,1,10
+12,NULL,Samantha,Jameson,00:00.0,Teller,2,1,10
+13,NULL,John,Blake,00:00.0,Head Teller,3,1,4
+14,NULL,Cindy,Mason,00:00.0,Teller,3,1,13
+15,NULL,Frank,Portman,00:00.0,Teller,3,1,13
+16,NULL,Theresa,Markham,00:00.0,Head Teller,4,1,4
+17,NULL,Beth,Fowler,00:00.0,Teller,4,1,16
+18,NULL,Rick,Tulman,00:00.0,Teller,4,1,16
